@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Allow folders so Git can look inside them
+!*/
+
+# Allow .gitignore and C# source files only
+!.gitignore
+!*.cs
